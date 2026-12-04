@@ -13,7 +13,7 @@
 
   <text x="0" y="30" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="url(#mark)" opacity="0.7">&#8220;</text>
 
-  <text x="38" y="26" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="14" font-style="italic" fill="#1f2328"><tspan x="38" dy="0">The greatest value of a picture is when it forces us to notice what we never expected to</tspan><tspan x="38" dy="20">see.</tspan></text>
+  <text x="38" y="26" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="14" font-style="italic" fill="#1f2328"><tspan x="38" dy="0">He who loses wealth loses much; he who loses a friend loses more; but he that loses his</tspan><tspan x="38" dy="20">courage loses all.</tspan></text>
 
-  <text x="38" y="76" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="14" fill="url(#accent)">&#8212; John Tukey</text>
+  <text x="38" y="76" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="14" fill="url(#accent)">&#8212; Miguel de Cervantes</text>
 </svg>
